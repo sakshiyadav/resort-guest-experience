@@ -1,3 +1,63 @@
+# Guest Journey Mapping
+
+## Objective
+
+Map the end-to-end resort guest journey to identify friction points, digital product opportunities, operational stakeholders and system integration requirements.
+
+## Customer Journey
+
+| Stage | Guest Goal | Pain Point | Digital Opportunity |
+|---|---|---|---|
+| Discovery and Booking | Find and reserve accommodation | Fragmented information | Unified booking experience |
+| Pre-arrival | Prepare for the upcoming stay | Limited service visibility | Personalised stay dashboard |
+| Arrival | Check in efficiently | Long queues and manual processes | Digital check-in |
+| During Stay | Access resort facilities and services | Disconnected reservations and service requests | Dining, spa and guest service management |
+| Departure | Settle charges and check out | Manual billing and waiting times | Express digital checkout |
+| Post-stay | Share feedback and access benefits | Limited guest engagement | Feedback and loyalty features |
+
+## Stakeholders and System Dependencies
+
+| Product Capability | Business Stakeholder | System Dependency |
+|---|---|---|
+| Stay Dashboard | Reservations and Marketing | CRM and Reservation System |
+| Digital Check-in | Front Desk and Hotel Operations | Property Management System and Identity Verification |
+| Dining Reservation | Food and Beverage | Restaurant Reservation Platform |
+| Spa Reservation | Wellness Operations | Spa Scheduling Platform |
+| Guest Service Requests | Housekeeping and Concierge | Service Management Platform |
+| Digital Checkout | Finance and Front Desk | PMS, POS and Payment Gateway |
+
+## Primary MVP User Flow
+
+1. Guest signs in or retrieves an existing reservation.
+2. Guest views the stay dashboard.
+3. Guest submits a digital check-in request.
+4. System validates reservation details and eligibility.
+5. Guest receives check-in confirmation or instructions for completing verification.
+6. Guest browses dining and spa availability.
+7. Guest submits a reservation request.
+8. Guest receives booking confirmation.
+9. Guest raises and tracks service requests.
+
+## Exception Scenarios
+
+- Reservation cannot be located.
+- Room is not ready for check-in.
+- Identity verification requires manual intervention.
+- Requested dining or spa slot is unavailable.
+- Service request cannot be assigned.
+- Third-party system is temporarily unavailable.
+
+## MVP Scope
+
+- Guest dashboard.
+- Digital check-in.
+- Dining and spa reservations.
+- Guest service requests and status tracking.
+
+## Validation
+
+The proposed journey and system dependencies are conceptual and require validation through guest interviews, operational workshops and technical discovery with relevant technology providers.
+
 ## Payment and Refund Journey
 
 ### Payment Capabilities
