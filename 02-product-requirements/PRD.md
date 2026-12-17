@@ -136,4 +136,96 @@ Deliver a seamless, personalised and convenient digital resort experience that c
 | NFR-002 | Availability | Target monthly platform availability of 99.9%. |
 | NFR-003 | Security | Encrypt sensitive data in transit and at rest. |
 | NFR-004 | Payment Security | Use PCI DSS-compliant payment processing and avoid storing raw card details. |
-| NFR-005 | Access Management |
+| NFR-005 | Access Management | Implement role-based access for operational teams. |
+| NFR-006 | Scalability | Support peak occupancy and concurrent guest transactions. |
+| NFR-007 | Privacy | Apply appropriate data minimisation, retention and privacy controls. |
+| NFR-008 | Accessibility | Target WCAG 2.2 AA conformance for applicable interfaces. |
+| NFR-009 | Reliability | Implement controlled retries, error handling and monitoring for failed integrations. |
+| NFR-010 | Auditability | Maintain transaction, refund and operational status audit logs. |
+
+## 9. System Integrations
+
+| External System | Purpose |
+|---|---|
+| Property Management System (PMS) | Reservation validation, check-in status and eligible room charging |
+| Customer Relationship Management (CRM) | Guest profiles and preferences |
+| Restaurant Reservation Platform | Dining availability and booking management |
+| Spa Scheduling Platform | Appointment availability and reservations |
+| Guest Service Management Platform | Service request routing and tracking |
+| Payment Gateway | Payment processing, transaction status and refunds |
+| Point of Sale (POS) | Service charges and billing information |
+| Finance / ERP | Transaction reconciliation and financial reporting |
+| Notification Service | Booking, payment and request status updates |
+
+All integrations are conceptual. Vendor selection, API availability and integration feasibility require further assessment.
+
+## 10. Success Metrics
+
+| KPI | Proposed Target |
+|---|---|
+| Digital check-in adoption | 60% of eligible stays |
+| Average check-in time | 40% reduction against baseline |
+| Digital guest service adoption | 50% of eligible requests |
+| Dining and spa booking conversion | 15% improvement against baseline |
+| Guest satisfaction | CSAT of at least 85% |
+| Payment success rate | At least 98% of valid payment attempts |
+| Average service resolution time | 25% reduction against baseline |
+| Transaction reconciliation accuracy | 99.9% |
+
+Targets are preliminary hypotheses and require proper baseline measurement and stakeholder validation.
+
+## 11. Key Risks and Mitigations
+
+| Risk | Mitigation |
+|---|---|
+| Third-party API limitations | Conduct technical feasibility assessment and early integration testing. |
+| Payment completed but booking unsuccessful | Implement booking and payment reconciliation with automated compensation or manual resolution. |
+| Duplicate payment | Implement idempotency and transaction reference validation. |
+| Outdated reservation availability | Validate availability before final confirmation. |
+| Guest identity verification failure | Provide an alternative assisted check-in process. |
+| Unsuccessful refund | Implement retry controls, monitoring and finance escalation. |
+| Low guest adoption | Conduct usability testing and introduce onboarding and communication campaigns. |
+| Data privacy and security risks | Complete privacy impact assessment and security testing. |
+| Operational readiness gaps | Conduct stakeholder training and implementation readiness reviews. |
+
+## 12. Release Readiness Criteria
+
+- All Must Have requirements implemented and validated.
+- Business-critical integration scenarios successfully tested.
+- No unresolved critical or high-severity defects unless formally accepted by authorised stakeholders.
+- Payment and refund reconciliation validated.
+- Security and privacy approvals completed.
+- Operational training and support documentation completed.
+- Business stakeholder UAT sign-off obtained.
+- Rollback and post-launch support plans established.
+
+## 13. Assumptions and Dependencies
+
+- Required hospitality platforms provide suitable integration capabilities.
+- Business stakeholders agree on reservation, check-in and refund policies.
+- Guest consent and identity verification requirements are established.
+- Development capacity and operational support are available.
+- Sufficient test environments and synthetic test data are available.
+
+## 14. Product Roadmap
+
+### Release 1 — MVP
+Guest dashboard, digital check-in, dining and spa reservations, service requests, payments and refunds.
+
+### Release 2 — Operational Enhancements
+Digital checkout, room charging enhancements, improved operational dashboards and service automation.
+
+### Release 3 — Personalisation
+Loyalty integration, personalised recommendations and advanced guest analytics.
+
+## 15. Open Questions
+
+- What identity verification is mandatory for digital check-in?
+- Which external systems are the authoritative sources of guest and reservation data?
+- What are the applicable cancellation and refund rules for each service?
+- Which payment methods and currencies need to be supported?
+- Who can approve exceptional refunds?
+- What service-level agreements apply to guest requests?
+- What integrations are available in the selected technology platforms?
+- What languages must be supported at launch?
+
